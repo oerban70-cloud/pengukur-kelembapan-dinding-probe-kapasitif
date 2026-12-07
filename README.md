@@ -10,7 +10,7 @@ Kamu jadi tahu dinding mana yang harus dikeringkan dulu sebelum mengecat
 ulang — bukan menebak, lalu cat mengelupas lagi dan uang terbuang.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/PGfn9hBaEwQ
 
 ## Komponen
 
